@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  /* Theme colors - dynamically loaded from config.json via ThemeProvider */
+  /* Default fallback values */
+  --background: #0F1014;
+  --surface: #1A1C20;
+  --surface-alt: #2A2D35;
+  --border: #1A1C20;
+  --primary: #697565;
+  --primary-hover: #5A6456;
+  --text-primary: #ECDFCC;
+  --text-secondary: #C4B8A8;
+  --text-muted: #697565;
+  --success: #4ade80;
+  --error: #f87171;
+  --user-bubble: #697565;
+  --assistant-bubble: #1A1C20;
+  
+  /* Legacy aliases for compatibility */
+  --background-secondary: var(--surface);
+  --accent: var(--primary);
+  --foreground: var(--text-primary);
+  --foreground-muted: var(--text-secondary);
+  --input: var(--surface);
+  --primary-foreground: var(--text-primary);
+  --secondary: var(--surface);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--background);
+  --muted-foreground: var(--text-secondary);
+  --card: var(--surface);
+  --card-foreground: var(--text-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+  font-feature-settings: "rlig" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

@@ -1,0 +1,63 @@
+{
+  "app": {
+    "name": "MCP Chat Client Template",
+    "shortName": "MCP Chat Client Template",
+    "description": "MCP Chat Client Template",
+    "tagline": "A template MCP client that can be used to make custom chatbots, MCP apps, or help with development testing.",
+    "taglineShort": "",
+    "icon": "🤖",
+    "accentIcon": "⚡"
+  },
+  "theme": {
+    "colors": {
+      "background": "custom theme",
+      "surface": "#1A1C20",
+      "surfaceAlt": "#2A2D35",
+      "border": "#1A1C20",
+      "primary": "#697565",
+      "primaryHover": "#5A6456",
+      "textPrimary": "#ECDFCC",
+      "textSecondary": "#C4B8A8",
+      "textMuted": "#697565",
+      "success": "#4ade80",
+      "error": "#f87171",
+      "userBubble": "#697565",
+      "assistantBubble": "end custom theme"
+    }
+  },
+  "mcp": {
+    "servers": {
+      "primary": {
+        "id": "arbitrary-id",
+        "name": "arbitrary-name",
+        "url": "http://localhost:8000",
+        "endpoint": "/mcp"
+      }
+    },
+    "client": {
+      "name": "arbitrary_name-web-client",
+      "version": "1.0.1"
+    },
+    "fallbackTools": []
+  },
+  "ai": {
+    "model": "claude-sonnet-4-20250514",
+    "maxTokens": 4000,
+    "maxToolCallIterations": 100,
+    "systemPrompt": "Insert a custom helpful system prompt."
+  },
+  "ui": {
+    "quickPrompts": [
+      "example prompt that will show on the UI 1",
+      "example prompt that will show on the UI 2",
+      "example prompt that will show on the UI .",
+      "example prompt that will show on the UI .",
+      "example prompt that will show on the UI n"
+    ],
+    "welcomeTitle": "UI welcome title",
+    "inputPlaceholder": "UI input placeholder",
+    "assistantAvatar": "🤖",
+    "userAvatar": "👤"
+  }
+}
+

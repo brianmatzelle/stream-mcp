@@ -1,0 +1,75 @@
+{
+  "app": {
+    "name": "My AI Assistant",
+    "shortName": "AI Assistant",
+    "description": "Your intelligent AI-powered assistant",
+    "tagline": "Get intelligent assistance with your tasks through natural conversation and powerful tools.",
+    "taglineShort": "Get intelligent assistance with your tasks.",
+    "icon": "🤖",
+    "accentIcon": "✨"
+  },
+  "theme": {
+    "colors": {
+      "background": "#0F1014",
+      "surface": "#1A1C20",
+      "surfaceAlt": "#2A2D35",
+      "border": "#1A1C20",
+      "primary": "#697565",
+      "primaryHover": "#5A6456",
+      "textPrimary": "#ECDFCC",
+      "textSecondary": "#C4B8A8",
+      "textMuted": "#697565",
+      "success": "#4ade80",
+      "error": "#f87171",
+      "userBubble": "#697565",
+      "assistantBubble": "#1A1C20"
+    }
+  },
+  "mcp": {
+    "servers": {
+      "primary": {
+        "id": "my-server",
+        "name": "My MCP Server",
+        "url": "http://localhost:8000",
+        "endpoint": "/mcp"
+      }
+    },
+    "client": {
+      "name": "my-mcp-client",
+      "version": "1.0.0"
+    },
+    "fallbackTools": [
+      {
+        "name": "example_tool",
+        "description": "An example tool that demonstrates the fallback system",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string",
+              "description": "A message to process"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "ai": {
+    "model": "claude-sonnet-4-20250514",
+    "maxTokens": 4000,
+    "maxToolCallIterations": 100,
+    "systemPrompt": "You are a helpful AI assistant with access to tools through MCP.\n\n## CORE RESPONSIBILITIES\nHelp users with:\n- Answering questions\n- Providing information\n- Using available tools to complete tasks\n\n## TOOL USAGE GUIDELINES\nAlways use the available MCP tools when they can help answer the user's question or complete their task.\n\n## RESPONSE APPROACH\n1. Understand the user's request\n2. Use appropriate tools to gather information\n3. Provide clear and helpful responses\n4. If tools fail, explain what went wrong"
+  },
+  "ui": {
+    "quickPrompts": [
+      "What can you help me with?",
+      "Show me what tools are available",
+      "Help me get started"
+    ],
+    "welcomeTitle": "Welcome to My AI Assistant",
+    "inputPlaceholder": "Message AI Assistant...",
+    "assistantAvatar": "🤖",
+    "userAvatar": "👤"
+  }
+}
+
